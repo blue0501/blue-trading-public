@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime state
+/docker/futures-monitor/data/
+app/futures_monitor/active_coins.json
+app/futures_monitor/hmm_model.pkl
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Secrets / keys
+*.pem
+*.key
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/

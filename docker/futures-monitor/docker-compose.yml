@@ -1,0 +1,24 @@
+services:
+  futures-monitor:
+    image: futures-monitor:latest
+    build:
+      context: ../../
+      dockerfile: docker/futures-monitor/Dockerfile
+    container_name: futures-monitor
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      # Persist SQLite state across container restarts
+      - ./data:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "5"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import futures_monitor"]
+      interval: 60s
+      timeout: 10s
+      start_period: 30s
+      retries: 3

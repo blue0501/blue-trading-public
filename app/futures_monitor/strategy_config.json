@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-03-31T00:00:00",
+  "ema_s": 13,
+  "ema_m": 34,
+  "ema_l": 55,
+  "atr_sl_mult": 2.0,
+  "atr_tp_mult": 3.5,
+  "adx_trend": 25.0,
+  "adx_range": 20.0,
+  "last_backtest": {
+    "pnl_pct": 16.77,
+    "sharpe": 10.87,
+    "max_dd": 4.36,
+    "win_rate": 61.1,
+    "trades": 18,
+    "data_range": "2026-02-02 ~ 2026-03-30"
+  }
+}
